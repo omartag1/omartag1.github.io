@@ -1,0 +1,19 @@
+# Saiful Islam Chiam
+> Website creator and founder of FormGhor. This is his official portfolio: the single page that links all of his websites, profiles and contact details.
+
+## Contact
+- Email: saiful.987.yu@gmail.com
+- Phone and WhatsApp: 01610-622995
+- Facebook, Instagram, TikTok: SaifulIslam.Chiam
+
+## Websites
+- [FormGhor](https://saiful-987-yu.github.io/formghor/): fill CV, ID card, visiting card and application forms online and print them on A4 paper (Bengali and English)
+- [FormGhor QR Tool](https://saiful-987-yu.github.io/formghor/qr/index.html): create QR codes from text or links, download as image or PDF, scan with the camera
+- [Amader Elaka](https://saiful-987-yu.github.io/amader-elaka/): local directory of drivers, doctors, shops, mosques and emergency services in Subarnachar, Noakhali
+
+## Profiles
+- [GitHub saiful-987-yu](https://github.com/saiful-987-yu)
+- [GitHub sic-987](https://github.com/sic-987)
+- [Facebook](https://facebook.com/SaifulIslam.Chiam)
+- [Instagram](https://instagram.com/SaifulIslam.Chiam)
+- [TikTok](https://tiktok.com/@SaifulIslam.Chiam)
